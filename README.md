@@ -1,11 +1,12 @@
 <!-- Animated Wave Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:790975,100:00d4ff&height=220&section=header&text=SUNETH&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20-%20AI%20and%20Automation%20Architect&descAlignY=60&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:790975,100:00d4ff&height=220&section=header&text=SUNETH&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20-%20Backend%20and%20Web%20Architect&descAlignY=60&descSize=18" width="100%" />
 </p>
 
-<!-- Multi-Color Mixing Typing Animation -->
+
+<!-- Clean Neon Blue Typing Animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=23&duration=3000&pause=1000&center=true&vCenter=true&width=760&lines=%2300B4D8:Building+Trilingual+AI+Agents+%26+WhatsApp+Bots+%F0%9F%A4%96;%23FF007F:Architecting+Scalable+Full-Stack+%26+Backend+Systems+%E2%9A%A1;%238B5CF6:Turning+Complex+Business+Workflows+into+Automation+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=22&duration=3000&pause=1000&color=00A8FF&center=true&vCenter=true&width=820&lines=Building+Trilingual+AI+Agents+%26+WhatsApp+Bots+%F0%9F%A4%96;Architecting+Scalable+Full-Stack+%26+Backend+Systems+%E2%9A%A1;Turning+Complex+Business+Workflows+into+Automation+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
 <!-- Profile Counters & Status Badges -->
@@ -24,8 +25,7 @@
       <h3>🚀 <code>whoami</code> — About Me</h3>
       <ul>
         <li>🎓 <b>BSc (Hons) Software Engineering</b> graduate (Birmingham City University / Java Institute).</li>
-        <li>🤖 Specializing in <b>AI Automation Workflows</b>, LLM integrations (<b>Google Gemini</b>), and high-volume <b>WhatsApp Cloud API</b> systems.</li>
-        <li>⚙️ Experienced in end-to-end full-stack engineering, REST APIs, cloud deployment, and database design.</li>
+         <li>⚙️ Experienced in end-to-end full-stack engineering, REST APIs, cloud deployment, and database design.</li>
         <li>🔧 Off-screen: Hardware/smartphone diagnostics & mechanical tuning enthusiast.</li>
       </ul>
     </td>
