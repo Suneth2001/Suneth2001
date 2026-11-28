@@ -2,7 +2,6 @@ name: Generate Neon Snake Animation
 
 on:
   schedule:
-    # Runs automatically every 12 hours
     - cron: "0 */12 * * *"
   workflow_dispatch:
   push:
@@ -23,7 +22,7 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=ff007f&color_dots=#161b22,#004b5c,#007b94,#00b4d8,#00f7ff
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#00f7ff&color_dots=#161b22,#0a2540,#00509d,#0096c7,#48cae4
 
       - name: Push snake.svg to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
